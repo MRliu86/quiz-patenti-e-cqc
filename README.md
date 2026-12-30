@@ -99,3 +99,9 @@ Il keystore di firma non è incluso nel repository.
 ## Licenza
 
 MIT — vedi [LICENSE](LICENSE). Creata da Leonardagoro Formato.
+
+## Aggiornamenti con Obtainium
+
+1. Installa [Obtainium](https://github.com/ImranR98/Obtainium/releases).
+2. Tocca **Aggiungi app** e incolla l'URL di questo repository: `https://github.com/MRliu86/quiz-patenti-e-cqc`
+3. Conferma: Obtainium rileverà le nuove release GitHub e ti proporrà l'aggiornamento dell'APK.
