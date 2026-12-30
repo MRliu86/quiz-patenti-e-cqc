@@ -1,0 +1,7 @@
+Prima release pubblica v0.1:
+• 12 categorie complete: AM, B, C, D, B+E, C+E, D+E, CAP KB, CQC Merci, CQC Persone ed estensioni
+• Simulazioni ufficiali, schede, studio, spiegazioni tutor con pulsante Leggi
+• Incroci e precedenze interattivi
+• Calendario, statistiche ed errori separati per patente
+• Versione TV/Fire TV con telecomando
+• Pulsante caffè con QR PayPal

@@ -1,0 +1,7 @@
+First public release v0.1:
+• 12 complete categories: AM, B, C, D, B+E, C+E, D+E, CAP KB, CQC Merci, CQC Persone and extensions
+• Official mock exams, cards, study, tutor explanations with Read button
+• Interactive junctions and priorities
+• Calendar, statistics and mistakes separated per licence
+• TV/Fire TV version with remote control
+• Coffee button with PayPal QR

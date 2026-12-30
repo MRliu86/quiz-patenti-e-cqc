@@ -1,0 +1,15 @@
+Quiz Patenti e CQC brings all 12 Italian licence categories into one free app: AM, B, C, D, B+E, C+E, D+E, CAP KB (taxi/NCC), CQC Merci, CQC Persone and both CQC extensions.
+
+Pick your licence in the Profile: each category behaves like a separate app, with its own attendance calendar, course, statistics, mistakes and settings.
+
+Features:
+• Mock exams in the official format of each category
+• Chapter cards with immediate correction
+• Tutor explanations for every question, with a Read button
+• Chapter study summaries you can read or listen to
+• Junctions and priorities: interactive right-of-way scenarios
+• Statistics, readiness index and mistake review
+• Text-to-speech and PDF export
+• Separate Android TV / Fire TV version with remote control
+
+Questions and answers from the official Portale dell'Automobilista lists. Explanations, summaries and redrawn figures are added study material, not official. Independent app, not affiliated with the Ministry. Free, offline, no account, no ads.

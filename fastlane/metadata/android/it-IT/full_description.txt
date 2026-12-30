@@ -1,0 +1,15 @@
+Quiz Patenti e CQC raccoglie in un'unica app gratuita le 12 categorie: AM, B, C, D, B+E, C+E, D+E, CAP KB (taxi/NCC), CQC Merci, CQC Persone, Estensione CQC Merci ed Estensione CQC Persone.
+
+Dal Profilo scegli la patente: ogni categoria si comporta come un'app separata, con calendario presenze, corso, statistiche, errori e impostazioni propri.
+
+Funzioni:
+• Simulazione d'esame nel formato ufficiale di ogni categoria
+• Schede per capitolo con correzione immediata
+• Spiegazioni tutor per ogni domanda, con pulsante Leggi per ascoltarle
+• Studio per capitolo con riassunti leggibili e ascoltabili
+• Incroci e precedenze: scenari interattivi con ordine di passaggio
+• Statistiche, indice di preparazione e ripasso errori
+• Lettura vocale e export PDF
+• Versione separata per Android TV e Fire TV con telecomando
+
+Domande e risposte dai listati ufficiali del Portale dell'Automobilista. Spiegazioni, riassunti e figure ridisegnate sono materiale di studio aggiunto, non ufficiale. App indipendente, non affiliata al Ministero. Gratis, offline, senza account e senza pubblicità.
