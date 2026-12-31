@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://mrliu86.github.io/quiz-patenti-e-cqc/sitemap.xml
+
+Sitemap: https://quiz-patenti-e-cqc.pages.dev/sitemap.xml

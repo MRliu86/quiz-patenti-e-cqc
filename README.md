@@ -12,7 +12,21 @@
 [![Ultima release](https://img.shields.io/github/v/release/MRliu86/quiz-patenti-e-cqc?style=flat-square&label=Release&color=1c2736)](https://github.com/MRliu86/quiz-patenti-e-cqc/releases/latest)
 [![Licenza](https://img.shields.io/github/license/MRliu86/quiz-patenti-e-cqc?style=flat-square&label=Licenza)](LICENSE)
 
-### [↓ Scarica l'ultima release](https://github.com/MRliu86/quiz-patenti-e-cqc/releases/latest) · [Sito](https://mrliu86.github.io/quiz-patenti-e-cqc/) · [Privacy](https://mrliu86.github.io/quiz-patenti-e-cqc/privacy.html)
+### [↓ Scarica l'ultima release](https://github.com/MRliu86/quiz-patenti-e-cqc/releases/latest) · [Sito](https://quiz-patenti-e-cqc.pages.dev/) · [Privacy](https://quiz-patenti-e-cqc.pages.dev/privacy.html)
+
+**Quiz patente gratis e offline per AM, B, C, D, B+E, C+E, D+E, CAP KB, CQC Merci e Persone: simulazioni, schede, riassunti, incroci e versione Android TV/Fire TV.**
+
+[Sito ufficiale](https://quiz-patenti-e-cqc.pages.dev/) · [Scarica APK](https://github.com/MRliu86/quiz-patenti-e-cqc/releases/latest) · [itch.io](https://leonardagoro.itch.io/quiz-patenti-e-cqc) · [Privacy](https://quiz-patenti-e-cqc.pages.dev/privacy.html)
+
+### Aggiornamenti con Obtainium
+
+- [Aggiungi a Obtainium](obtainium://app/%7B%22id%22%3A%22it.leonardagoro.quizpatentiecqc%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FMRliu86%2Fquiz-patenti-e-cqc%22%2C%22author%22%3A%22MRliu86%22%2C%22name%22%3A%22Quiz%20Patenti%20e%20CQC%22%2C%22preferredApkIndex%22%3A0%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%20%5C%22%5EQuiz-Patenti-e-CQC-v%5B0-9.%5D%2B%5C%5C%5C%5C.apk%24%5C%22%7D%22%7D)
+- [Aggiungi a Obtainium TV](obtainium://app/%7B%22id%22%3A%22it.leonardagoro.quizpatentiecqc.tv%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FMRliu86%2Fquiz-patenti-e-cqc%22%2C%22author%22%3A%22MRliu86%22%2C%22name%22%3A%22Quiz%20Patenti%20e%20CQC%20TV%22%2C%22preferredApkIndex%22%3A0%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%20%5C%22%5EQuiz-Patenti-e-CQC-TV-v%5B0-9.%5D%2B%5C%5C%5C%5C.apk%24%5C%22%7D%22%7D)
+
+### Altre app gratuite
+
+- [Quiz CQC Merci](https://quiz-cqc-merci.pages.dev/)
+- [GPS Camion](https://gps-camion.pages.dev/)
 
 <p><img src="docs/screenshots/1-home.png" width="180" alt="Home"> <img src="docs/screenshots/2-esame.png" width="180" alt="Simulazione esame"> <img src="docs/screenshots/3-schede.png" width="180" alt="Schede"> <img src="docs/screenshots/4-studio.png" width="180" alt="Studio"></p>
 
@@ -60,10 +74,10 @@ Domande e risposte dai listati ufficiali del Portale dell'Automobilista (aggiorn
 
 Altri canali:
 
-- [Repository Droid-ify](https://mrliu86.github.io/quiz-patenti-e-cqc/fdroid/repo)
+- [Repository Droid-ify](https://quiz-patenti-e-cqc.pages.dev/fdroid/repo)
 - [Orion Store](https://orionstore.pages.dev/)
 
-In Droid-ify aggiungi il repository `https://mrliu86.github.io/quiz-patenti-e-cqc/fdroid/repo`. Su Orion Store cerca **Quiz Patenti e CQC**.
+In Droid-ify aggiungi il repository `https://quiz-patenti-e-cqc.pages.dev/fdroid/repo`. Su Orion Store cerca **Quiz Patenti e CQC**.
 
 > **Nota per chi aveva la versione privata di prova (v0.2–v0.4):** la release pubblica riparte da v0.1 (versionCode 1), quindi Android non la installa sopra la privata con versionCode superiore. Disinstalla la privata (perderai i dati locali) oppure attendi una versione pubblica con versionCode superiore a 4.
 
@@ -99,9 +113,3 @@ Il keystore di firma non è incluso nel repository.
 ## Licenza
 
 MIT — vedi [LICENSE](LICENSE). Creata da Leonardagoro Formato.
-
-## Aggiornamenti con Obtainium
-
-1. Installa [Obtainium](https://github.com/ImranR98/Obtainium/releases).
-2. Tocca **Aggiungi app** e incolla l'URL di questo repository: `https://github.com/MRliu86/quiz-patenti-e-cqc`
-3. Conferma: Obtainium rileverà le nuove release GitHub e ti proporrà l'aggiornamento dell'APK.
